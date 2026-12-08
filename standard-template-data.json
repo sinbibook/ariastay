@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.38.0",
-    "generatedAt": "2026-12-08T04:57:26.052557415Z",
+    "version": "1.39.0",
+    "generatedAt": "2026-12-08T04:58:39.996260395Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -15,7 +15,9 @@
     "address": "강원특별자치도 춘천시 서면 경춘로 1063 아리아 스테이 독채 펜션",
     "latitude": 37.8243135267806,
     "longitude": 127.62509535341,
-    "contactPhone": [ ],
+    "contactPhone": [
+      "070-4657-6332"
+    ],
     "contactEmail": "",
     "checkin": "15:00",
     "checkout": "11:00",
