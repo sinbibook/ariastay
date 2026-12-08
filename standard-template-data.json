@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.15.0",
-    "generatedAt": "2026-12-08T03:11:17.107987394Z",
+    "version": "1.16.0",
+    "generatedAt": "2026-12-08T03:12:44.118509154Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -1230,7 +1230,7 @@
                     }
                   ],
                   "blockId": "d4ed7538-8120-46db-9bf7-672bc8acb7e0",
-                  "description": "펜션 앞 북한강의 사계절 풍경을 바라보며\n힐링의 시간을 보내보세요."
+                  "description": "북한강의 사계절 풍경을 바라보며\n힐링의 시간을 보내보세요."
                 }
               ]
             }
