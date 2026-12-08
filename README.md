@@ -1,1 +1,1 @@
-# ariastay
+# template-full-banner-slider-flat Template
