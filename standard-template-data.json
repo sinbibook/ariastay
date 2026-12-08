@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.16.0",
-    "generatedAt": "2026-12-08T03:12:44.118509154Z",
+    "version": "1.17.0",
+    "generatedAt": "2026-12-08T03:13:26.292714218Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -945,7 +945,7 @@
                 "description": ""
               },
               "essence": {
-                "title": "",
+                "title": "아침의 맑은 빛과 오후의 따스한 햇살이 같은 풍경을 조금씩 다른 빛깔로 물들입니다. 마음에 드는 자리에 머물며 계절의 변화를 천천히 느껴보세요.",
                 "images": [
                   {
                     "id": "01a25392-ac2f-7969-b2a5-dc82ca17ff7e",
@@ -966,7 +966,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "A Day in Soft Light"
               },
               "gallery": {
                 "title": "Special",
