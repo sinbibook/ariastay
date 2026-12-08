@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.10.0",
-    "generatedAt": "2026-12-08T03:03:39.848352929Z",
+    "version": "1.11.0",
+    "generatedAt": "2026-12-08T03:05:57.447078516Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -157,6 +157,22 @@
             "id": "01a25371-f907-76a4-a32d-05486cdb38a6",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25371-e07a-79c3-928c-6576a40e794f/main/1796696307578-pz92u4gp6h.JPG",
             "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2539b-e049-7f78-95bb-a4958c26ded3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25371-e07a-79c3-928c-6576a40e794f/main/1796699053591-qli8euq006.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2539b-df81-731b-b6eb-9c04ff1a4b0f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25371-e07a-79c3-928c-6576a40e794f/main/1796699053594-zr3vcrg63m.jpg",
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -371,7 +387,7 @@
           {
             "id": "01a24fbc-7a97-7f78-ac9c-899962217900",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/9cryxfOBbgDp.jpg",
-            "sortOrder": 26,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -381,7 +397,7 @@
           {
             "id": "01a24fbc-7a99-71be-942d-0e73bac6c81f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/3NeJE6O8Dnrf.jpg",
-            "sortOrder": 27,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -389,7 +405,7 @@
           {
             "id": "01a24fbc-7a99-7410-bbd0-4e6b75b8ce32",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/DnpslJ2dXKYT.jpg",
-            "sortOrder": 28,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -397,7 +413,7 @@
           {
             "id": "01a24fbc-7a99-7481-a3b9-0b1f72b939bf",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/HZjxvRfLBEGV.jpg",
-            "sortOrder": 29,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -405,7 +421,7 @@
           {
             "id": "01a24fbc-7a99-74c2-8f19-d52c1977b09c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/oAvMKJxW4s3j.jpg",
-            "sortOrder": 30,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -413,7 +429,7 @@
           {
             "id": "01a24fbc-7a99-772a-913f-b57cc9110a61",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/5BurKpXsSkGj.jpg",
-            "sortOrder": 31,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -421,7 +437,7 @@
           {
             "id": "01a24fbc-7a99-77c7-8a26-c94afc047524",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/mwQbCMRTnhFZ.jpg",
-            "sortOrder": 32,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -429,7 +445,7 @@
           {
             "id": "01a24fbc-7a99-79f9-b2fe-eb29c273c66c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/OTu6WBoNhgcb.jpg",
-            "sortOrder": 33,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -437,7 +453,7 @@
           {
             "id": "01a24fbc-7a99-7a8a-9e91-9d0d3c42d294",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/R8SEJNXci4q1.jpg",
-            "sortOrder": 34,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -445,7 +461,7 @@
           {
             "id": "01a24fbc-7a99-7bba-b053-0cfba1b01fd6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/CtlEDbipUMue.jpg",
-            "sortOrder": 35,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -453,7 +469,7 @@
           {
             "id": "01a24fbc-7a99-7c4a-8121-9aae05a07c50",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/3oA70vQVrYPd.jpg",
-            "sortOrder": 36,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -461,7 +477,7 @@
           {
             "id": "01a24fbc-7a99-7d37-aeb8-4ee96a686799",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/CTd3KJ0IYF7M.jpg",
-            "sortOrder": 37,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -469,7 +485,7 @@
           {
             "id": "01a24fbc-7a99-7d8c-a430-a7d1cae97882",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/07/837YWhIAxdkD.jpg",
-            "sortOrder": 38,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -1142,7 +1158,7 @@
                     }
                   ],
                   "blockId": "46298848-8f8b-49c4-99f0-f6875a2a18db",
-                  "description": ""
+                  "description": "시원한 물결과 함께하는 프라이빗 공간에서\n편안한 휴식과 즐거운 시간을 경험해보세요.\n"
                 },
                 {
                   "title": "Private BBQ",
@@ -1165,7 +1181,7 @@
                     }
                   ],
                   "blockId": "22e46893-0252-4904-967b-7019c91cbf17",
-                  "description": ""
+                  "description": "여유로운 공간에서 즐기는 식사 시간은\n단순한 한 끼를 넘어 특별한 기억으로 남습니다.\n"
                 },
                 {
                   "title": "River",
@@ -1188,7 +1204,7 @@
                     }
                   ],
                   "blockId": "d4ed7538-8120-46db-9bf7-672bc8acb7e0",
-                  "description": ""
+                  "description": "펜션 앞 북한강의 사계절 풍경을 바라보며\n힐링의 시간을 보내보세요."
                 }
               ]
             }
