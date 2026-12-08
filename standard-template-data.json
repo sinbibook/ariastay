@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-08T03:13:26.292714218Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-08T03:14:49.755394786Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -975,7 +975,7 @@
                     "id": "01a25392-acb4-7de4-a084-e3708c705fe2",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/index_gallery/1796698450679-knrxovhxky.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "청량한 물놀이",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -983,7 +983,7 @@
                     "id": "01a25392-acb9-7688-b4e2-e5c2608ee431",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/index_gallery/1796698450680-th2sp5ojho.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "따뜻한 온기",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -999,7 +999,7 @@
                     "id": "01a25392-ac5c-7e82-bd2a-0c0dc5d04ec5",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/index_gallery/1796698450680-itttx410o4.jpg",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "잔잔한 풍경",
                     "isSelected": true,
                     "blockId": null
                   }
