@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.21.0",
-    "generatedAt": "2026-12-08T03:16:53.202581551Z",
+    "version": "1.22.0",
+    "generatedAt": "2026-12-08T03:19:34.417806226Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -1137,7 +1137,7 @@
                     "blockId": null
                   }
                 ],
-                "description": ""
+                "description": "계절마다 조금씩 달라지는 풍경을 바라보며\n바쁜 일상에서 잠시 벗어나 편안히 쉬어 가세요.\n\n나뭇잎 사이로 바람이 지나는 오후부터\n소중한 사람과 못다 한 이야기를 나누는 저녁까지,\n춘천 아리아 스테이 독채 펜션에서 보낸 하루가 따뜻한 기억으로 남기를 바랍니다."
               },
               "about": [
                 {
@@ -1156,7 +1156,7 @@
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/main_about/1796698825635-xmr6x7jdlc.jpg",
                       "sortOrder": 1,
                       "description": "",
-                      "isSelected": true,
+                      "isSelected": false,
                       "blockId": "3a56bb74-c2e5-4464-9802-140287df2b25"
                     }
                   ],
