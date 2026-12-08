@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.22.0",
-    "generatedAt": "2026-12-08T03:19:34.417806226Z",
+    "version": "1.23.0",
+    "generatedAt": "2026-12-08T03:20:58.408739444Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -1141,7 +1141,7 @@
               },
               "about": [
                 {
-                  "title": "",
+                  "title": "Healing Place",
                   "images": [
                     {
                       "id": "01a25398-6514-7714-b71f-b8b77b9b3c50",
@@ -1156,12 +1156,12 @@
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/main_about/1796698825635-xmr6x7jdlc.jpg",
                       "sortOrder": 1,
                       "description": "",
-                      "isSelected": false,
+                      "isSelected": true,
                       "blockId": "3a56bb74-c2e5-4464-9802-140287df2b25"
                     }
                   ],
                   "blockId": "3a56bb74-c2e5-4464-9802-140287df2b25",
-                  "description": ""
+                  "description": "자연의 사계절 풍경 속에서\n편안한 휴식의 순간을 보내보세요."
                 },
                 {
                   "title": "Private Pool",
