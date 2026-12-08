@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-08T02:48:49.407140739Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-08T02:50:30.224656428Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -1116,7 +1116,10 @@
             "family": "Cormorant"
           }
         },
-        "color": null
+        "color": {
+          "primary": "#FFFFFF",
+          "secondary": "#374838"
+        }
       },
       "property": {
         "name": "춘천 아리아 스테이 독채 펜션",
