@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.50.0",
-    "generatedAt": "2026-12-11T03:01:25.657205379Z",
+    "version": "1.51.0",
+    "generatedAt": "2026-12-11T03:21:44.562311475Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -1345,10 +1345,86 @@
           "sections": [
             {
               "hero": {
-                "images": [ ]
+                "images": [
+                  {
+                    "id": "01a2631e-f029-77b7-b9a1-5103f94c349a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_logo/1796959301246-camaugydze.png",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "6e3258e1-30b6-45a7-81fb-5d1958d474e8"
+                  },
+                  {
+                    "id": "01a2631e-efbd-7275-a92b-2df29d687ba4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_logo/1796959301283-pgrjwoymkh.png",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "9c2349ac-13ce-4871-85d4-f127d7c96032"
+                  },
+                  {
+                    "id": "01a2631e-f003-7faf-be42-624307bc1c64",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_logo/1796959301225-8mj3o97n7x.png",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "188a767f-0e74-46ee-941d-4fe92a8c2551"
+                  }
+                ]
               },
-              "about": [ ],
-              "enabled": false
+              "about": [
+                {
+                  "order": 2,
+                  "images": [
+                    {
+                      "id": "01a2631e-f0b2-720f-8222-f5df425c16c6",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_background/1796959301232-4i3yiqocnm.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "188a767f-0e74-46ee-941d-4fe92a8c2551"
+                    }
+                  ],
+                  "blockId": "188a767f-0e74-46ee-941d-4fe92a8c2551",
+                  "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
+                  "propertyName": "춘천 아리아 스테이 독채 펜션"
+                },
+                {
+                  "order": 1,
+                  "domain": "bailvillage.kr",
+                  "images": [
+                    {
+                      "id": "01a2631e-effd-774e-be11-c56cddbe5f47",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_background/1796959301227-dezlr5jimt.webp",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "9c2349ac-13ce-4871-85d4-f127d7c96032"
+                    }
+                  ],
+                  "blockId": "9c2349ac-13ce-4871-85d4-f127d7c96032",
+                  "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
+                  "propertyName": "강촌 바일마을 애견 독채 풀빌라 펜션"
+                },
+                {
+                  "order": 3,
+                  "domain": "yeoyustay.co.kr",
+                  "images": [
+                    {
+                      "id": "01a2631e-efa2-7607-8a60-94756ed8642b",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/landing_background/1796959301224-3wwem3794o.webp",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "6e3258e1-30b6-45a7-81fb-5d1958d474e8"
+                    }
+                  ],
+                  "blockId": "6e3258e1-30b6-45a7-81fb-5d1958d474e8",
+                  "propertyId": "ea7b4196-12d1-4bad-aa6a-8c7cc4ad69b3",
+                  "propertyName": "춘천 여유스테이펜션"
+                }
+              ],
+              "enabled": true
             }
           ]
         }
