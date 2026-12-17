@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.64.0",
-    "generatedAt": "2026-12-17T08:09:12.830658540Z",
+    "version": "1.65.0",
+    "generatedAt": "2026-12-17T08:45:28.619537318Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "ariastay.kr",
-    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13952",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1801813",
     "ybsId": "82017",
     "tripPropertyId": "13952",
     "partnerType": "distributor_a",
