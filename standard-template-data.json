@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.67.0",
-    "generatedAt": "2026-12-18T05:14:53.099806019Z",
+    "version": "1.68.0",
+    "generatedAt": "2026-12-18T05:20:22.293081734Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1f76f-d51a-7d68-9dbf-50bca2ca3151",
     "homepageId": "01a25379-fb21-7f86-b7ba-88fc35a85fc5"
@@ -634,7 +634,7 @@
   "rooms": [
     {
       "id": "01a20b65-e57f-7fee-a8b2-adb9044a77a9",
-      "name": "아리아 라운지 (1층/파티거실+방1/노래방시설)",
+      "name": "아리아 라운지 (파티거실+방1/노래방시설)",
       "description": "독채형, 거실1+침대룸(싱글침대1)+주방1+화장실1\r\n35평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,가스레인지,인덕션,식탁,정수기,전자레인지",
       "roomInfo": "",
       "usageGuide": "",
@@ -808,7 +808,7 @@
     },
     {
       "id": "01a20b65-e5e8-7a89-b906-1a407af6dac3",
-      "name": "아리아 스테이 (1+2층/파티거실+침대룸4/독채60평)",
+      "name": "아리아 스테이(파티거실+침대룸4/노래방시설/독채60평)",
       "description": "독채형+복층형+분리형, 거실2+침대룸(싱글침대1)+침대룸(퀸침대2)+침대룸(퀸침대2)+침대룸(싱글침대2)+주방1+화장실2\r\n60평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,가스레인지,인덕션,식탁,정수기,전자레인지,테라스",
       "roomInfo": "",
       "usageGuide": "",
@@ -904,7 +904,6 @@
       "roomViews": [ ],
       "roomStructures": [
         "독채",
-        "복층",
         "분리형"
       ],
       "status": "active",
@@ -2049,8 +2048,8 @@
             "title": "",
             "images": [
               {
-                "id": "01a28793-0e53-7123-bd1a-f1df7ae50a74",
-                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/popup/1797570891009-wa7cr62hae.png",
+                "id": "01a28798-1502-70b8-8b0e-e9354333ae13",
+                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25379-fb21-7f86-b7ba-88fc35a85fc5/popup/1797571220420-68ernog087.png",
                 "sortOrder": 0,
                 "description": "",
                 "isSelected": true,
